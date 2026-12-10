@@ -1,8 +1,8 @@
 import SwiftUI
 import SwiftData
 
-/// Детальная страница проекта: сводка, задачи, записи времени.
-/// Разделы «Оплаты», «Документы», «Статистика» реализует Диана — здесь заглушки.
+/// Детальная страница проекта: состояние, заказчик, задачи, записи времени,
+/// ссылки на отчёты, оплаты и документы, экспорт в Excel для бухгалтерии.
 struct ProjectDetailView: View {
     @Environment(\.modelContext) private var context
     @Environment(TimerService.self) private var timerService
@@ -12,6 +12,8 @@ struct ProjectDetailView: View {
     @State private var showingAddTask = false
     @State private var showingAddTime = false
     @State private var showingEditProject = false
+    @State private var exportURL: URL? = nil
+    @State private var exportError: String? = nil
 
     private var activeTasks: [ProjectTask] {
         project.tasks
@@ -34,28 +36,37 @@ struct ProjectDetailView: View {
 
     var body: some View {
         List {
-            // Сводка проекта
+            // Панель состояния: статус и общее время
             Section {
-                VStack(alignment: .leading, spacing: 8) {
-                    HStack {
-                        StatusBadge(status: project.status)
-                        Spacer()
-                        Text(formatDuration(totalTime))
-                            .font(.title3.monospacedDigit().weight(.semibold))
-                            .accessibilityLabel("Всего времени")
-                    }
-                    if let client = project.clientName, !client.isEmpty {
-                        Label(client, systemImage: "person.fill")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                    }
-                    if let rate = project.ratePerHour {
-                        Label("\(formatMoney(rate, currency: project.currency)) в час", systemImage: "banknote")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                    }
+                HStack {
+                    StatusBadge(status: project.status)
+                    Spacer()
+                    Text(formatDuration(totalTime))
+                        .font(.title3.monospacedDigit().weight(.semibold))
+                        .accessibilityLabel("Всего времени")
                 }
                 .padding(.vertical, 4)
+            } header: {
+                Text("Состояние")
+            }
+
+            // Заказчик и ставка
+            Section {
+                if let client = project.clientName, !client.isEmpty {
+                    Label(client, systemImage: "person.fill")
+                        .font(.subheadline)
+                } else {
+                    Label("Заказчик не указан", systemImage: "person")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+                if let rate = project.ratePerHour {
+                    Label("\(formatMoney(rate, currency: project.currency)) в час", systemImage: "banknote")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+            } header: {
+                Text("Заказчик")
             }
 
             // Задачи
@@ -98,11 +109,39 @@ struct ProjectDetailView: View {
                 }
             }
 
-            // Разделы другого разработчика
-            Section("В разработке (Диана)") {
-                DisabledSectionRow(title: "Оплаты и чеки", icon: "banknote")
-                DisabledSectionRow(title: "Документы", icon: "doc.text")
-                DisabledSectionRow(title: "Отчёт по времени и статистика", icon: "chart.bar")
+            // Отчёты, оплаты, документы
+            Section("Учёт") {
+                NavigationLink {
+                    ProjectTimeReportView(project: project)
+                } label: {
+                    Label("Отчёт по времени", systemImage: "chart.bar")
+                }
+                NavigationLink {
+                    PaymentsView(project: project)
+                } label: {
+                    Label("Оплаты и чеки", systemImage: "banknote")
+                }
+                NavigationLink {
+                    DocumentsView(project: project)
+                } label: {
+                    Label("Документы", systemImage: "doc.text")
+                }
+            }
+
+            // Экспорт для бухгалтерии
+            Section("Экспорт") {
+                Button {
+                    exportExcel()
+                } label: {
+                    Label("Выгрузить задачи и время в Excel", systemImage: "tablecells")
+                }
+                .accessibilityIdentifier("exportExcelButton")
+
+                if let url = exportURL {
+                    ShareLink(item: url) {
+                        Label("Поделиться файлом Excel", systemImage: "paperplane")
+                    }
+                }
             }
         }
         .navigationTitle(project.name)
@@ -113,6 +152,11 @@ struct ProjectDetailView: View {
                     showingEditProject = true
                 }
             }
+        }
+        .alert("Ошибка экспорта", isPresented: .constant(exportError != nil)) {
+            Button("OK") { exportError = nil }
+        } message: {
+            Text(exportError ?? "")
         }
         .sheet(isPresented: $showingEditProject) {
             NavigationStack {
@@ -130,9 +174,19 @@ struct ProjectDetailView: View {
             }
         }
     }
+
+    private func exportExcel() {
+        do {
+            exportURL = try ExcelExportService.exportProject(project)
+        } catch {
+            exportError = error.localizedDescription
+        }
+    }
 }
 
-/// Строка задачи с чекбоксом, приоритетом, дедлайном и действиями свайпа.
+/// Строка задачи с чекбоксом, приоритетом, дедлайном и кнопкой таймера.
+/// Когда таймер на задаче идёт — вместо тега «Таймер» показывается кнопка остановки (квадратик),
+/// поэтому отступы строки не меняются при запуске таймера.
 struct TaskRow: View {
     @Environment(\.modelContext) private var context
     @Environment(TimerService.self) private var timerService
@@ -179,26 +233,25 @@ struct TaskRow: View {
                             .font(.caption2)
                             .foregroundStyle(isOverdue ? Color.red : Color.secondary)
                     }
-                    if isTimerActive {
-                        Label("Таймер", systemImage: "timer")
-                            .font(.caption2)
-                            .foregroundStyle(.blue)
-                    }
                 }
             }
 
             Spacer()
 
-            if !task.isDone && !isTimerActive {
+            if !task.isDone {
                 Button {
-                    timerService.start(on: task)
+                    if isTimerActive {
+                        timerService.stop()
+                    } else {
+                        timerService.start(on: task)
+                    }
                 } label: {
-                    Image(systemName: "play.circle")
+                    Image(systemName: isTimerActive ? "stop.fill" : "play.circle")
                         .font(.title3)
                         .foregroundStyle(.blue)
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("Запустить таймер")
+                .accessibilityLabel(isTimerActive ? "Остановить таймер" : "Запустить таймер")
             }
         }
         .contentShape(Rectangle())
@@ -227,15 +280,5 @@ struct TaskRow: View {
         case .medium: return .orange
         case .low: return .secondary
         }
-    }
-}
-
-struct DisabledSectionRow: View {
-    let title: String
-    let icon: String
-
-    var body: some View {
-        Label(title, systemImage: icon)
-            .foregroundStyle(.secondary)
     }
 }
