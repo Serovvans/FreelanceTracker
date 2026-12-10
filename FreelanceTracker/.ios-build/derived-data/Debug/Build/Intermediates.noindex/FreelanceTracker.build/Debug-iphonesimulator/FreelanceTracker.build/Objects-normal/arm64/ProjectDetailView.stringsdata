@@ -1,0 +1,128 @@
+{
+  "source": "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "В разработке (Диана)",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ в час",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Всего времени",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Задачи",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Новая задача",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Время",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Добавить время вручную",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Вручную",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Изменить",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "Снять отметку",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 167
+        }
+      },
+      {
+        "comment": "",
+        "key": "Отметить выполненной",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 167
+        }
+      },
+      {
+        "comment": "",
+        "key": "Запустить таймер",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 201
+        }
+      },
+      {
+        "comment": "",
+        "key": "до %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Таймер",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 183
+        }
+      },
+      {
+        "comment": "",
+        "key": "Удалить",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 214
+        }
+      }
+    ]
+  },
+  "version": 1
+}

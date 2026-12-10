@@ -1,0 +1,48 @@
+{
+  "source": "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntriesListView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Записей пока нет — запустите таймер на задаче или добавьте время вручную.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Удалить",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "идёт",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ – %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "изменено",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 97
+        }
+      }
+    ]
+  },
+  "version": 1
+}

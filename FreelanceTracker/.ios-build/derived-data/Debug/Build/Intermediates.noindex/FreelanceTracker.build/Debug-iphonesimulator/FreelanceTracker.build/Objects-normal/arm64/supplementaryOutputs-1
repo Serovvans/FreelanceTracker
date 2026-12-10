@@ -1,0 +1,23 @@
+{
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntriesListView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntriesListView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntriesListView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntriesListView.dia",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntriesListView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntriesListView.swiftdeps"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntryFormView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntryFormView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntryFormView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntryFormView.dia",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntryFormView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/TimeEntryFormView.swiftdeps"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Placeholders/ComingSoonView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/ComingSoonView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/ComingSoonView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/ComingSoonView.dia",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/ComingSoonView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/ComingSoonView.swiftdeps"
+  }
+}

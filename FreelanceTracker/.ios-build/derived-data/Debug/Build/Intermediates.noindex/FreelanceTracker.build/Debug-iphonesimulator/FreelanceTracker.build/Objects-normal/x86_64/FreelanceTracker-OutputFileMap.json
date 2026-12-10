@@ -1,0 +1,229 @@
+{
+  "" : {
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary.dia",
+    "emit-module-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary-emit-module.dia",
+    "pch" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary.swiftdeps"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/ContentView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntriesListView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntriesListView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntryFormView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntryFormView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Placeholders/ComingSoonView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ComingSoonView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectDetailView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectDetailView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectFormView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectFormView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectsListView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectsListView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Settings/SettingsView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Tasks/TaskFormView.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TaskFormView~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Timer/ActiveTimerBar.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ActiveTimerBar~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/FreelanceTrackerApp.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTrackerApp~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/DocumentItem.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/DocumentItem~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Enums.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Enums~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Payment.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Payment~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Project.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Project~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/ProjectTask.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/ProjectTask~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/TimeEntry.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeEntry~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/AppSettings.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/AppSettings~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/BackupService.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/BackupService~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimeReportService.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimeReportService~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimerService.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/TimerService~partial.swiftmodule"
+  },
+  "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Shared/Formatting.swift" : {
+    "const-values" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.swiftconstvalues",
+    "dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.d",
+    "diagnostics" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.dia",
+    "index-unit-output-path" : "/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.o",
+    "llvm-bc" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.bc",
+    "object" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.o",
+    "swift-dependencies" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting.swiftdeps",
+    "swiftmodule" : "/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Formatting~partial.swiftmodule"
+  }
+}

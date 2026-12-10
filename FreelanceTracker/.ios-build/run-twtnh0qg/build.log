@@ -1,0 +1,524 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj -scheme FreelanceTracker -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.0
+
+2026-12-10 15:14:18.919 xcodebuild[34473:702849] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'FreelanceTracker' in project 'FreelanceTracker' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: fe960e032e9d087ddb42b1f40a4e3950
+Build description path: /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/XCBuildData/fe960e032e9d087ddb42b1f40a4e3950.xcbuilddata
+CreateBuildDirectory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    builtin-create-build-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    builtin-create-build-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+CreateBuildDirectory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    builtin-create-build-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    builtin-create-build-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    builtin-create-build-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    builtin-create-build-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker-a127d7e73cb4f914b525900f9c42c937-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker.xcodeproj
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker-a127d7e73cb4f914b525900f9c42c937-VFS-iphonesimulator/all-product-headers.yaml
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/empty-FreelanceTracker.plist (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/empty-FreelanceTracker.plist
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.SwiftFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.SwiftFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.LinkFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.LinkFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker_const_extract_protocols.json (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-OutputFileMap.json (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.SwiftConstValuesFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker_const_extract_protocols.json (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.SwiftFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.SwiftFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.SwiftConstValuesFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.LinkFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.LinkFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker-OutputFileMap.json (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker.hmap (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker.hmap
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker.DependencyStaticMetadataFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker.DependencyMetadataFileList (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-project-headers.hmap (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-project-headers.hmap
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-own-target-headers.hmap (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-generated-files.hmap (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-generated-files.hmap
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-target-headers.hmap (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-non-framework-target-headers.hmap (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibPath-normal-x86_64.txt (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibInstallName-normal-x86_64.txt (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibPath-normal-arm64.txt (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibInstallName-normal-arm64.txt (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    write-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    /bin/mkdir -p /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app
+
+ProcessInfoPlistFile /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app/Info.plist /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/empty-FreelanceTracker.plist (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    builtin-infoPlistUtility /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/empty-FreelanceTracker.plist -producttype com.apple.product-type.application -genpkginfo /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app/Info.plist
+
+Ld /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -F/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -install_name @rpath/FreelanceTracker.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker_dependency_info.dat -o /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/Binary/__preview.dylib
+
+Ld /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -F/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -install_name @rpath/FreelanceTracker.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker_dependency_info.dat -o /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+CreateUniversalBinary /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app/__preview.dylib normal arm64\ x86_64 (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/Binary/__preview.dylib /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/FreelanceTracker.app/__preview.dylib
+
+SwiftDriver FreelanceTracker normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FreelanceTracker -Onone -enforce-exclusivity\=checked @/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -F /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex -sdk-module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker_const_extract_protocols.json -Xcc -iquote -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-generated-files.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-own-target-headers.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-target-headers.hmap -Xcc -iquote -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-project-headers.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources-normal/x86_64 -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources/x86_64 -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-Swift.h -working-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver FreelanceTracker normal arm64 com.apple.xcode.tools.swift.compiler (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FreelanceTracker -Onone -enforce-exclusivity\=checked @/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -F /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex -sdk-module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker_const_extract_protocols.json -Xcc -iquote -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-generated-files.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-own-target-headers.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-target-headers.hmap -Xcc -iquote -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-project-headers.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources-normal/arm64 -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources/arm64 -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/arm64/FreelanceTracker-Swift.h -working-directory /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdbool-DRHVIWBGRHU3U0P5WFX33PNEE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdarg-1AGX8R1MSSK8HOR7E4RS88QND.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/SwiftShims-1EXRH0JG9PSH52E6DE7M6XA4S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ptrauth-27WW3O2AM944HAH41FRT07FP0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ptrcheck-EA3J9WOX6RCBLWILCQVM6CK9X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_float-4ZPKEY0MY1Z4BTV6IVNVKU1H6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_AvailabilityInternal-1TMER0A26D7O0SY83RJ07FWJK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stddef-A2X3HNINC3X2EU2MQ899FJY45.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stddef-7M7S4B12WH6HKTT5Q17UV1MO4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ptrauth-3T1KSUPY64FJ38LC7MFUNSM6V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdarg-A8H9MXUXL5D9GES1UN6Z6E2VJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/DeveloperToolsSupport-2VYOW7JBNBT7B5MVXJZQC6GHH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ptrcheck-DUDNM1O5JWQZKX5E7F49Y4RD3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_float-3181S36Z8YFH7H1CIBPS91IG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_DarwinFoundation1-9YR0XPP54D1RP4WTSGX816IFX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_AvailabilityInternal-5VGPBZ64CA29RT4L76DMAEIO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdbool-CGN4NN1LNN1Z8ILRNWQM5PGHB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_SwiftConcurrencyShims-9X2NS2YDAND1F5CXZVOEY4PUC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_SwiftConcurrencyShims-B2WMF0BCE2JOMZ5EWXWHY4XFJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/SwiftShims-B3GFYOH10XPJGP0GX3UYDPPG0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/DeveloperToolsSupport-9UF3FZ3WJDNVLGYLA18ICK6I0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_DarwinFoundation1-4GNAKB6EHXJZCERSP8PVH77TD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_limits-7U29XW3J0TU9E2YKSRKZ11IJ0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_DarwinFoundation2-ACS5YABKMKM0UCA3ETFCXV6K3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_limits-9RO8C7H75HAYC91N01GPE9HOV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_DarwinFoundation2-186ULCLXAYZ33SJPEG8DTOPWJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/sys_types-7KPS7GYJ5SPUKHREEOUHNLZZX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdint-73H5RUM0K0NCU80O0Z32MLWNE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_tgmath-AA0S8GR1IISULS62CR4IENRRW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdatomic-AC2J419J3S4KWBV0RHA3WF9HO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_DarwinFoundation3-8IKZ1GZFI062EOAQ9D396FZAV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdint-4O0YCJUX455R99KDB6QHKDH8V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/sys_types-BXS93BRVF312SENV6HVQFDDWD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_tgmath-43NIPPINTIZDF2HFST6VKSKSG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_stdatomic-1Y64DBAOIFWHY9XM0681B7A4K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_DarwinFoundation3-6CQUWZ551R1K3N5M8S7U7SVRZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_intrinsics-2GZ9YHJDAPMU2VCK5MO4POYH9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_intrinsics-7VUYPKOSQ2ZW40FKC8MC5DD9A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_inttypes-BRCEHGANXP1BEC62DIRBO3OYZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Darwin-4GMWXNLFXXRBJPUU2XB3NYYJ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/_Builtin_inttypes-8XHBSL4GYP7W5Z7TOW0PU55CN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Darwin-4Q038AKUL6KF1NGZAFRSL85I0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/simd-A87AISXPRSJP051RCK2IOIOJU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ObjectiveC-50DUEKN4VETO6K8EPRKDLS6LZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/MachO-4KOM40X0TTH7K9H3UWUG3SZOE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/simd-6HU00WSZ30BLK8J35FW53DL3W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ObjectiveC-DQH8DOPRWWBS5V0SLG8GLLAWT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/MachO-UMX6MHN5OW3OEYC76ANYNWDQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/os_object-84F75YOJ0L8U3EUVJPYIT7L3I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/os_workgroup-C1V9J152DC1H7JB33Z0D32V3R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/os_object-891ZRQ2N2PHD6VJYEQL3ZMPPP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Dispatch-2EHZELABB2BKH4YNOAWM6KTCN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/os_workgroup-1SEDBZ7YFZ7EKJAABWVF2A5UB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreFoundation-2SU23RJ139ODN05X1IS4CCNVU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/XPC-DGDT6CWN2OTETPVU5XT4HHKFR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Dispatch-88HZ2UVIZ1XZMM9INXQ8VM2RF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Spatial-4FQBD0LCGZ1J9IF7YF3V4P4LK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/os-22BXGW595D5486S5UAAQ1VKBZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/XPC-4AH82THACBQ9OQL5U9OTA2WH3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreFoundation-EI65AV6X4QEZ3JJ79FK71M895.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreGraphics-DTVELQNKGKI9FILB0AILRA1FJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CFNetwork-2M3KK1QI7UVK65BC8DJUTHED3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Security-5P1HES4ZW9ZBLU61GJNDNGXG2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/os-E6OOY196034FVIZGSQ85EC0JX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Spatial-5FOKIF74EPRJ2MXW0HHSDR95R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Security-6ENVDBD859BWN9C6VEQ8FNNPH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CFNetwork-74UBB6D9IPSA64THSRN4388OU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreGraphics-BYBM8UN9VJNTH3NKO770AXXJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Foundation-5RLY3AJ6Q0ESK7PLX0A2AKZJD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreText-V7ZKBAK89D9RMYLGCFN0X026.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ImageIO-CSP99V2VOR2CGAFE92UCHVNGR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreText-B272EQC7ROKBQQHKM753R09FF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/ImageIO-CKX157BUP07X85BBZSNOG6FCX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Foundation-CWZ3LXFYJJIURHGAOTL3898Z2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/IOSurface-CEPEFGBL1CU7NGTX0SISWOZUP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/OpenGLES-1HSWW211M6Y70NF994QW3LT7J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Accessibility-4MX4MDVZ3CXD0MARDTRZJO9S6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/FileProvider-EN0JULCHE0K3D0GYA2HJWUDFZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Symbols-3PJULJ5J87MVSJX8FNNJS0P06.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UniformTypeIdentifiers-DK7W5G5AP7ZUGAM9PK8UCAQ8F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/DataDetection-54MTVSYG8YHWZ3F7T1IPM55L0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UserNotifications-2BKZQ0QTZ8YIC7X0TVGNNWFZ6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/OSLog-24TN6F0WPJKIB5Z6VXCD8QNMK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreData-DZ2SOSTXV9TAOVECSYQ1AEMSK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UIUtilities-C7NPT21AQB8RXGA1YDW632F71.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Metal-8R3ND0YUQUYJLVIV07KMBIX2V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreTransferable-DUU4AO2T919JJCX7I4RSF4NN2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/OpenGLES-17KG307YU6UCETQYEMXFR48SE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/FileProvider-EC0YKDJZQDTUQD2D4KFAC8EN1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/DataDetection-12UXVALI53YDMUAY52IXEF1DZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Symbols-1H0WK94B1UZJOG39W4DEUB7W6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreData-3QUXXXL71FXKXLKP9MRABFBMD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreTransferable-3A7DD9XRZLWMZC2Q4OGDVK838.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Accessibility-COQR9MROZRUBR6H3U9BEG0WHA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UserNotifications-9MYY0CJPJ59IPYC8A8ZSWV7G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/IOSurface-DAPF5634HA0BJSKRS7JUQ1P5K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UIUtilities-CWFQXOG74YVEPUWNHV185V8O2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/OSLog-CIWGSNFKPWKZDOJZAB7WZZWH5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UniformTypeIdentifiers-3MG74DI2Z2KROLLW0DLOROLR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreVideo-9JYQE1XJBPABQ448GW1J0IUEH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Metal-3U1I8C3TKOPEY2XAO9FDB3R45.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreImage-7V67EM2YNECUON19QXJC0WL8I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/QuartzCore-659DFI8NL297RZ9RPO6L39QX1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/SwiftUICore-7PJ219N3MO4OZ9D592XLRO89M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreVideo-94E2ZLALZ6UZCM4G1W0OMFS3H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UIKit-4LNNC4O7194H4W4768ZX1Z911.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/CoreImage-DXQCLDJZD9J19FLG6EMXYEWK0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/QuartzCore-5NG7D87W12IOLVLVQK03J3ZIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/SwiftUICore-4JGW9OTYL18MJZHV2PBVC8DC6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/UIKit-EE0N0FNALQ054YGF2CI1STVVA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/SwiftUI-E14NU3D6SIFPB85ZI4NUIERIS.pcm
+
+SwiftCompile normal x86_64 Compiling\ TimeEntriesListView.swift,\ TimeEntryFormView.swift,\ ComingSoonView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntriesListView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntryFormView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Placeholders/ComingSoonView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntriesListView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntryFormView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Placeholders/ComingSoonView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 Compiling\ SettingsView.swift,\ TaskFormView.swift,\ ActiveTimerBar.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Settings/SettingsView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Tasks/TaskFormView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Timer/ActiveTimerBar.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Settings/SettingsView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Tasks/TaskFormView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Timer/ActiveTimerBar.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ FreelanceTracker (in target 'FreelanceTracker' from project 'FreelanceTracker')
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntriesListView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/ManualTime/TimeEntryFormView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Placeholders/ComingSoonView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectDetailView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectFormView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Projects/ProjectsListView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Settings/SettingsView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Tasks/TaskFormView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Features/Timer/ActiveTimerBar.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/DocumentItem.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Enums.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Payment.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Project.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/ProjectTask.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/TimeEntry.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/AppSettings.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/BackupService.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimeReportService.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimerService.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Shared/Formatting.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/ContentView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/FreelanceTrackerApp.swift -target x86_64-apple-ios17.0-simulator -disable-cross-import-overlay-search -swift-module-cross-import SwiftData /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/SwiftData.framework/Modules/SwiftData.swiftcrossimport/CoreData.swiftoverlay -swift-module-cross-import SwiftData /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/SwiftData.framework/Modules/SwiftData.swiftcrossimport/SwiftUI.swiftoverlay -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftDataMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftDataMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-dependencies-1.json -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -I /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -F /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -module-cache-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker -enable-anonymous-context-mangled-names -file-compilation-dir /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-generated-files.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-own-target-headers.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-all-target-headers.hmap -Xcc -iquote -Xcc /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/FreelanceTracker-project-headers.hmap -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources-normal/x86_64 -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources/x86_64 -Xcc -I/Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/DerivedSources -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name FreelanceTracker -frontend-parseable-output -disable-clang-spi -target-sdk-version 26.0 -target-sdk-name iphonesimulator26.0 -clang-target x86_64-apple-ios26.0-simulator -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -emit-module-doc-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.swiftdoc -emit-module-source-info-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.swiftsourceinfo -emit-objc-header-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-Swift.h -serialize-diagnostics-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary-emit-module.dia -emit-dependencies-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker-primary-emit-module.d -o /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.swiftmodule -emit-abi-descriptor-path /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/Build/Intermediates.noindex/FreelanceTracker.build/Debug-iphonesimulator/FreelanceTracker.build/Objects-normal/x86_64/FreelanceTracker.abi.json
+
+EmitSwiftModule normal x86_64 (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+@__swiftmacro_16FreelanceTracker11AppSettingsC20timerReminderEnabled18ObservationTrackedfMp_.swift:6:17: error: static member 'requestNotificationAuthorization' cannot be used on instance of type 'AppSettings'
+                requestNotificationAuthorization()
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+@__swiftmacro_16FreelanceTracker11AppSettingsC20timerReminderEnabled10ObservablefMr5_.swift:1:1: note: in expansion of macro 'ObservationTracked' on property 'timerReminderEnabled' here
+@ObservationTracked
+^
+@__swiftmacro_16FreelanceTracker11AppSettingsC20timerReminderEnabled10ObservablefMr5_.swift:1:1: note: in expansion of macro 'ObservationTracked' on property 'timerReminderEnabled' here
+@ObservationTracked
+^
+
+SwiftCompile normal x86_64 Compiling\ TimerService.swift,\ Formatting.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimerService.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Shared/Formatting.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimerService.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Shared/Formatting.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 Compiling\ ContentView.swift,\ FreelanceTrackerApp.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/ContentView.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/FreelanceTrackerApp.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/ContentView.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/FreelanceTrackerApp.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 Compiling\ DocumentItem.swift,\ Enums.swift,\ Payment.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/DocumentItem.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Enums.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Payment.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/DocumentItem.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Enums.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Payment.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 Compiling\ Project.swift,\ ProjectTask.swift,\ TimeEntry.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Project.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/ProjectTask.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/TimeEntry.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/Project.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/ProjectTask.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Models/TimeEntry.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 Compiling\ AppSettings.swift,\ BackupService.swift,\ TimeReportService.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/AppSettings.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/BackupService.swift /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimeReportService.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/AppSettings.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/BackupService.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftCompile normal x86_64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/FreelanceTracker/Services/TimeReportService.swift (in target 'FreelanceTracker' from project 'FreelanceTracker')
+    cd /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/ivan/Desktop/HSE/MobileDev/FreelanceTracker/.ios-build/derived-data/Debug/ModuleCache.noindex/SwiftUI-2M86XV5HQSLA42O5ABI9S3Y1A.pcm
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftEmitModule normal x86_64 Emitting\ module\ for\ FreelanceTracker (in target 'FreelanceTracker' from project 'FreelanceTracker')
+	EmitSwiftModule normal x86_64 (in target 'FreelanceTracker' from project 'FreelanceTracker')
+	Building project FreelanceTracker with scheme FreelanceTracker and configuration Debug
+(3 failures)
