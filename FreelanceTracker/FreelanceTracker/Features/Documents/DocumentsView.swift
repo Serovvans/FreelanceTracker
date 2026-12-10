@@ -139,8 +139,23 @@ struct DocumentsView: View {
             }
         }
         .sheet(item: $previewURL) { url in
-            QuickLookPreview(url: url)
-                .ignoresSafeArea()
+            NavigationStack {
+                QuickLookPreview(url: url)
+                    .ignoresSafeArea(edges: .bottom)
+                    .navigationTitle(url.lastPathComponent)
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar {
+                        ToolbarItem(placement: .topBarLeading) {
+                            Button {
+                                previewURL = nil
+                            } label: {
+                                Image(systemName: "xmark")
+                                    .font(.body.weight(.semibold))
+                            }
+                            .accessibilityLabel("Закрыть")
+                        }
+                    }
+            }
         }
         .alert("Ошибка импорта", isPresented: .constant(importError != nil)) {
             Button("OK") { importError = nil }
