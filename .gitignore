@@ -8,5 +8,8 @@ DerivedData/
 # Сборки через скрипты (.ios-build рядом с проектом)
 .ios-build/
 
+# Скриншоты проверки
+artifacts/
+
 # macOS
 .DS_Store
