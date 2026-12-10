@@ -11,6 +11,7 @@ struct SettingsView: View {
     @State private var showingResetConfirm = false
     @State private var importResult: Result<Int, Error>? = nil
     @State private var exportError: String? = nil
+    @State private var reminderHoursText: String = ""
 
     var body: some View {
         @Bindable var bindableSettings = settings
@@ -27,10 +28,22 @@ struct SettingsView: View {
             Section("Таймер") {
                 Toggle("Напоминать о долгом таймере", isOn: $bindableSettings.timerReminderEnabled)
                 if bindableSettings.timerReminderEnabled {
+                    // Ручная настройка порога в часах (по умолчанию 4 ч).
+                    HStack {
+                        Text("Напоминать через")
+                        Spacer()
+                        TextField("4", text: $reminderHoursText)
+                            .keyboardType(.decimalPad)
+                            .multilineTextAlignment(.trailing)
+                            .frame(maxWidth: 70)
+                            .accessibilityIdentifier("reminderHoursField")
+                        Text("ч")
+                            .foregroundStyle(.secondary)
+                    }
                     Stepper(
-                        "Порог: \(formatHours(bindableSettings.timerReminderHours))",
+                        "Точная настройка: \(formatHours(bindableSettings.timerReminderHours))",
                         value: $bindableSettings.timerReminderHours,
-                        in: 0.5...12,
+                        in: 0.5...48,
                         step: 0.5
                     )
                 }
@@ -57,14 +70,31 @@ struct SettingsView: View {
             }
 
             Section {
-                Button(role: .destructive) {
+                Button {
                     showingResetConfirm = true
                 } label: {
                     Label("Удалить все данные", systemImage: "trash")
+                        .foregroundStyle(.red)
                 }
+                .accessibilityIdentifier("deleteAllDataButton")
             }
         }
         .navigationTitle("Настройки")
+        .onAppear {
+            reminderHoursText = hoursText(settings.timerReminderHours)
+        }
+        .onChange(of: reminderHoursText) { _, newValue in
+            let normalized = newValue.replacingOccurrences(of: ",", with: ".")
+            if let hours = Double(normalized), hours > 0 {
+                settings.timerReminderHours = min(max(hours, 0.5), 48)
+            }
+        }
+        .onChange(of: settings.timerReminderHours) { _, newValue in
+            let text = hoursText(newValue)
+            if reminderHoursText != text {
+                reminderHoursText = text
+            }
+        }
         .alert("Ошибка экспорта", isPresented: .constant(exportError != nil)) {
             Button("OK") { exportError = nil }
         } message: {
@@ -120,6 +150,11 @@ struct SettingsView: View {
 
     private func formatHours(_ hours: Double) -> String {
         hours.truncatingRemainder(dividingBy: 1) == 0 ? "\(Int(hours)) ч" : String(format: "%.1f ч", hours)
+    }
+
+    /// "4" / "2,5" — без суффикса «ч», для поля ввода.
+    private func hoursText(_ hours: Double) -> String {
+        hours.truncatingRemainder(dividingBy: 1) == 0 ? "\(Int(hours))" : String(format: "%.1f", hours)
     }
 
     private func export() {

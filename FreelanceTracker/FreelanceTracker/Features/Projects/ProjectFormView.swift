@@ -84,12 +84,30 @@ struct ProjectFormView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .topBarLeading) {
-                Button("Отмена") { dismiss() }
+                Button {
+                    dismiss()
+                } label: {
+                    Image(systemName: "xmark")
+                        .font(.body.weight(.semibold))
+                }
+                .accessibilityLabel("Отменить")
             }
             ToolbarItem(placement: .topBarTrailing) {
-                Button("Сохранить") { save() }
-                    .disabled(!canSave)
-                    .accessibilityIdentifier("saveProjectButton")
+                Button {
+                    save()
+                } label: {
+                    Image(systemName: "checkmark")
+                        .font(.body.weight(.bold))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 5)
+                        .background(
+                            Capsule().fill(canSave ? Color.blue : Color.gray.opacity(0.4))
+                        )
+                }
+                .disabled(!canSave)
+                .accessibilityLabel("Сохранить")
+                .accessibilityIdentifier("saveProjectButton")
             }
         }
         .onAppear {

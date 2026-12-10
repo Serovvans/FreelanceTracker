@@ -8,8 +8,12 @@ struct ProjectsListView: View {
     @State private var showingAdd = false
     @State private var showArchived = false
 
+    /// Завершённые проекты сразу попадают в архив: в основном списке остаются
+    /// только активные и приостановленные, всё остальное — под переключателем «Архив».
     private var visibleProjects: [Project] {
-        showArchived ? projects : projects.filter { $0.status != .archived }
+        showArchived
+            ? projects
+            : projects.filter { $0.status != .archived && $0.status != .completed }
     }
 
     var body: some View {
@@ -20,27 +24,59 @@ struct ProjectsListView: View {
                 }
                 .swipeActions(edge: .trailing) {
                     Button(role: .destructive) {
-                        context.delete(project)
-                        try? context.save()
+                        delete(project)
                     } label: {
                         Label("Удалить", systemImage: "trash")
                     }
-                    if project.status != .archived {
+                    if project.status == .archived {
                         Button {
-                            project.status = .archived
-                            try? context.save()
-                        } label: {
-                            Label("Архив", systemImage: "archivebox")
-                        }
-                        .tint(.gray)
-                    } else {
-                        Button {
-                            project.status = .active
-                            try? context.save()
+                            setStatus(project, .active)
                         } label: {
                             Label("Вернуть", systemImage: "arrow.uturn.backward")
                         }
                         .tint(.orange)
+                    } else {
+                        Button {
+                            setStatus(project, .archived)
+                        } label: {
+                            Label("Архив", systemImage: "archivebox")
+                        }
+                        .tint(.gray)
+                    }
+                }
+                .contextMenu {
+                    // Быстрые действия по зажатию плашки проекта.
+                    if project.status != .active && project.status != .archived {
+                        Button {
+                            setStatus(project, .active)
+                        } label: {
+                            Label("Активировать", systemImage: "play.circle")
+                        }
+                    }
+                    if project.status != .completed && project.status != .archived {
+                        Button {
+                            setStatus(project, .completed)
+                        } label: {
+                            Label("Завершить", systemImage: "checkmark.circle")
+                        }
+                    }
+                    if project.status != .archived {
+                        Button {
+                            setStatus(project, .archived)
+                        } label: {
+                            Label("В архив", systemImage: "archivebox")
+                        }
+                    } else {
+                        Button {
+                            setStatus(project, .active)
+                        } label: {
+                            Label("Вернуть из архива", systemImage: "arrow.uturn.backward")
+                        }
+                    }
+                    Button(role: .destructive) {
+                        delete(project)
+                    } label: {
+                        Label("Удалить", systemImage: "trash")
                     }
                 }
             }
@@ -75,6 +111,16 @@ struct ProjectsListView: View {
                 }
             }
         }
+    }
+
+    private func setStatus(_ project: Project, _ status: ProjectStatus) {
+        project.status = status
+        try? context.save()
+    }
+
+    private func delete(_ project: Project) {
+        context.delete(project)
+        try? context.save()
     }
 }
 

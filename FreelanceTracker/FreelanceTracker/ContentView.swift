@@ -10,15 +10,19 @@ struct ContentView: View {
                 Label("Проекты", systemImage: "folder.fill")
             }
 
-            ComingSoonView(title: "Статистика", owner: "Диана", icon: "chart.bar.fill")
-                .tabItem {
-                    Label("Статистика", systemImage: "chart.bar.fill")
-                }
+            NavigationStack {
+                StatisticsView()
+            }
+            .tabItem {
+                Label("Статистика", systemImage: "chart.bar.fill")
+            }
 
-            ComingSoonView(title: "Документы", owner: "Диана", icon: "doc.text.fill")
-                .tabItem {
-                    Label("Документы", systemImage: "doc.text.fill")
-                }
+            NavigationStack {
+                DocumentsView()
+            }
+            .tabItem {
+                Label("Документы", systemImage: "doc.text.fill")
+            }
 
             NavigationStack {
                 SettingsView()

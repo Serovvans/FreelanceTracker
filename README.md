@@ -20,9 +20,12 @@ FreelanceTracker/FreelanceTracker/
 │   ├── TimerService.swift      # таймер на задаче: start/pause/resume/stop, восстановление после перезапуска
 │   ├── TimeReportService.swift # агрегация времени за период (общий интерфейс для отчётов и статистики)
 │   ├── BackupService.swift     # экспорт/импорт всех данных в JSON
+│   ├── ExcelExportService.swift# выгрузка задач и времени проекта в Excel (.xlsx) для бухгалтерии
+│   ├── AttachmentsStore.swift  # хранение файлов (чеки, документы) в Documents/Attachments
 │   └── AppSettings.swift       # настройки (UserDefaults): валюта, напоминание о таймере
 ├── Shared/Formatting.swift     # форматирование времени/денег, палитра проектов, Color(hex:)
-└── Features/                   # экраны по модулям: Projects, Tasks, Timer, ManualTime, Settings, Placeholders
+└── Features/                   # экраны по модулям: Projects, Tasks, Timer, ManualTime, Settings,
+                                # Reports (отчёты по времени), Payments, Documents, Statistics
 ```
 
 Ключевые решения:
@@ -30,7 +33,7 @@ FreelanceTracker/FreelanceTracker/
 - Таймер привязан к конкретной задаче (`TimeEntry.task` обязателен); одновременно активен один таймер. Пауза закрывает текущую `TimeEntry`, продолжение создаёт новую — история не мутирует.
 - Активная запись (`end == nil`) восстанавливается после перезапуска приложения, время не теряется.
 - Итог за период по проекту — сумма всех `TimeEntry` по всем задачам с обрезкой по границам периода (`TimeReportService`).
-- Вкладки «Статистика» и «Документы» — заглушки (`ComingSoonView`) для части Дианы; ей доступна готовая БД и `TimeReportService`.
+- Реализованы все разделы: отчёты по времени, оплаты и чеки, документы, статистика (вкладки без заглушек).
 
 ## Сборка
 
