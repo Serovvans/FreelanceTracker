@@ -4,6 +4,7 @@ iOS-приложение для самозанятых: трекер проек�
 
 - **Платформа:** iOS 17+, Swift, SwiftUI, Xcode
 - **Документация:** [docs/technical-specification.md](docs/technical-specification.md)
+- **Распределение задач:** [docs/task-distribution.md](docs/task-distribution.md)
 
 ## Структура
 
