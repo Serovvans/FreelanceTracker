@@ -1,0 +1,12 @@
+# Xcode
+*.xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Сборки через скрипты (.ios-build рядом с проектом)
+.ios-build/
+
+# macOS
+.DS_Store
