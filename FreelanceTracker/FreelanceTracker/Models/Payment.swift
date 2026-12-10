@@ -13,6 +13,15 @@ final class Payment {
 
     var project: Project?
 
+    /// Статус с автоматическим определением просрочки:
+    /// запланированная оплата с прошедшей датой считается просроченной.
+    var effectiveStatus: PaymentStatus {
+        if status == .planned && date < Date() {
+            return .overdue
+        }
+        return status
+    }
+
     init(
         amount: Decimal,
         currency: String = "RUB",
