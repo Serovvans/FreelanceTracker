@@ -18,6 +18,17 @@
 			path = FreelanceTracker;
 			sourceTree = "<group>";
 		};
+		000000000000000000000101 /* FreelanceTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = FreelanceTrackerTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFileReference section */
@@ -28,10 +39,24 @@
 			path = FreelanceTracker.app;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
+		000000000000000000000102 /* FreelanceTrackerTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = FreelanceTrackerTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		000000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000103 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -45,6 +70,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000001 /* FreelanceTracker */,
+				000000000000000000000101 /* FreelanceTrackerTests */,
 				000000000000000000000004 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,6 +79,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000005 /* FreelanceTracker.app */,
+				000000000000000000000102 /* FreelanceTrackerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -80,7 +107,48 @@
 			productReference = 000000000000000000000005 /* FreelanceTracker.app */;
 			productType = "com.apple.product-type.application";
 		};
+		000000000000000000000106 /* FreelanceTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000112 /* Build configuration list for PBXNativeTarget "FreelanceTrackerTests" */;
+			buildPhases = (
+				000000000000000000000103 /* Frameworks */,
+				000000000000000000000104 /* Sources */,
+				000000000000000000000105 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000108 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				000000000000000000000101 /* FreelanceTrackerTests */,
+			);
+			name = FreelanceTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = FreelanceTrackerTests;
+			productReference = 000000000000000000000102 /* FreelanceTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00000000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000006;
+			remoteInfo = FreelanceTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000108 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000006 /* FreelanceTracker */;
+			targetProxy = 000000000000000000000109 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXProject section */
 		00000000000000000000000A /* Project object */ = {
@@ -92,6 +160,10 @@
 				TargetAttributes = {
 					000000000000000000000006 = {
 						CreatedOnToolsVersion = 17.0;
+					};
+					000000000000000000000106 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 000000000000000000000006;
 					};
 				};
 			};
@@ -111,6 +183,7 @@
 			projectRoot = "";
 			targets = (
 				000000000000000000000006 /* FreelanceTracker */,
+				000000000000000000000106 /* FreelanceTrackerTests */,
 			);
 		};
 /* End PBXProject section */
@@ -123,10 +196,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		000000000000000000000105 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		000000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000104 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -295,6 +382,48 @@
 			};
 			name = Release;
 		};
+		000000000000000000000110 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.serov.FreelanceTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FreelanceTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FreelanceTracker";
+			};
+			name = Debug;
+		};
+		000000000000000000000111 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.serov.FreelanceTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FreelanceTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FreelanceTracker";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -312,6 +441,15 @@
 			buildConfigurations = (
 				00000000000000000000000E /* Debug */,
 				00000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000112 /* Build configuration list for PBXNativeTarget "FreelanceTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000110 /* Debug */,
+				000000000000000000000111 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

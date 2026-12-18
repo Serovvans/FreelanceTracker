@@ -1,45 +1,128 @@
 # Freelance Project Tracker
 
-iOS-приложение для самозанятых: трекер проектов с задачами, таймером, учётом оплат и документов.
+Офлайн-приложение для самозанятых и фрилансеров: учёт проектов, задач, рабочего времени, оплат и документов.
 
-- **Платформа:** iOS 17+, Swift, SwiftUI, Xcode
-- **Документация:** [docs/technical-specification.md](docs/technical-specification.md)
-- **Распределение задач:** [docs/task-distribution.md](docs/task-distribution.md)
-- **Xcode-проект:** [FreelanceTracker/FreelanceTracker.xcodeproj](FreelanceTracker/FreelanceTracker.xcodeproj) (схема `FreelanceTracker`, bundle id `com.serov.FreelanceTracker`)
+- **Пользователь:** один владелец устройства, без регистрации и серверной части.
+- **Платформа:** iOS 17+, SwiftUI, SwiftData.
+- **Инструменты:** Xcode 16+; конфигурация проекта проверена в Xcode 26.0.
+- **Зависимости:** только системные фреймворки, менеджер пакетов и API-ключи не нужны.
+- **Xcode-проект:** `FreelanceTracker/FreelanceTracker.xcodeproj`, схема `FreelanceTracker`, bundle id `com.serov.FreelanceTracker`.
+- **Версия приложения:** 1.0. Базовый коммит этой ревизии: `dab21ea`; итоговый хеш сдачи фиксируется после внесения изменений.
 
-## Архитектура
+## Основной пользовательский сценарий
 
-SwiftUI + SwiftData, MVVM с сервисным слоем, без сторонних зависимостей.
+1. Создать проект и указать заказчика, ставку и валюту.
+2. Добавить в проект задачу.
+3. Запустить таймер на задаче, при необходимости поставить его на паузу и продолжить.
+4. Остановить таймер: запись времени сохраняется в проекте.
+5. Открыть «Отчёт по времени» и увидеть суммарную длительность и разбивку по задачам.
 
+Демонстрационные данные создаются через интерфейс. Для проверки используйте синтетические названия, например «Демо-проект» и «Тестовая задача»; реальные персональные данные и документы не нужны.
+
+## Структура репозитория
+
+```text
+MobileDev/
+├── README.md
+├── FreelanceTracker/
+│   ├── FreelanceTracker.xcodeproj/   # Проект, app target и test target
+│   ├── FreelanceTracker/             # Исходники приложения
+│   └── FreelanceTrackerTests/        # XCTest: ключевые правила учёта времени
+├── docs/
+│   ├── architecture.md               # Модули, поток данных, доступ к документам
+│   ├── acceptance.md                 # Ручная приёмка и граничные случаи
+│   ├── ai-usage.md                   # Роль ИИ и перепроверка его вклада
+│   ├── technical-specification.md    # Исходная постановка и контракты модулей
+│   └── task-distribution.md          # Ответственность участников
+└── demo/
+    └── test-summary.md               # Команды, среда и результаты проверки
 ```
+
+## Запуск с чистой копии
+
+```bash
+git clone https://github.com/Serovvans/FreelanceTracker.git
+cd FreelanceTracker
+open FreelanceTracker/FreelanceTracker.xcodeproj
+```
+
+1. В Xcode выбрать схему **FreelanceTracker** и симулятор с iOS 17 или новее.
+2. Нажать **Product → Run** (`⌘R`). Подписывание для симулятора и сторонние сервисы не требуются.
+3. После запуска на пустом хранилище появится экран «Нет проектов».
+4. Нажать «+», создать «Демо-проект», затем добавить задачу и запустить таймер. После остановки запись должна появиться в разделе «Время» проекта.
+
+Если список симуляторов пуст, сначала установить платформу iOS через **Xcode → Settings → Components** и создать симулятор через **Window → Devices and Simulators**.
+
+## Автоматические тесты
+
+Тесты находятся в `FreelanceTracker/FreelanceTrackerTests/TimeReportServiceTests.swift`. Они проверяют обрезку записей по границам периода, учёт активного таймера, агрегацию по задачам и сортировку разбивки.
+
+Запуск из корня репозитория:
+
+```bash
+xcodebuild test \
+  -project FreelanceTracker/FreelanceTracker.xcodeproj \
+  -scheme FreelanceTracker \
+  -destination 'platform=iOS Simulator,name=iPhone 17,OS=latest'
+```
+
+Вместо `iPhone 17` можно подставить имя установленного симулятора из `xcrun simctl list devices available`. В Xcode тот же набор запускается через **Product → Test** (`⌘U`). Фактическая среда и результат последней проверки зафиксированы в [demo/test-summary.md](demo/test-summary.md).
+
+## Архитектура и поток данных
+
+Используется SwiftUI + SwiftData, разбиение по feature-модулям и сервисный слой. Это не строгий MVVM: локальное состояние экранов хранится в `@State`, состояние таймера — в `@Observable TimerService`, а представления работают с `ModelContext` напрямую.
+
+```text
 FreelanceTracker/FreelanceTracker/
-├── FreelanceTrackerApp.swift   # точка входа: ModelContainer + environment-сервисы
-├── ContentView.swift           # корневой TabView + панель активного таймера
-├── Models/                     # @Model-сущности: Project, ProjectTask, TimeEntry, Payment, DocumentItem
+├── FreelanceTrackerApp.swift   # ModelContainer и environment-сервисы
+├── ContentView.swift           # Корневой TabView и панель активного таймера
+├── Models/                     # Project, ProjectTask, TimeEntry, Payment, DocumentItem
 ├── Services/
-│   ├── TimerService.swift      # таймер на задаче: start/pause/resume/stop, восстановление после перезапуска
-│   ├── TimeReportService.swift # агрегация времени за период (общий интерфейс для отчётов и статистики)
-│   ├── BackupService.swift     # экспорт/импорт всех данных в JSON
-│   ├── ExcelExportService.swift# выгрузка задач и времени проекта в Excel (.xlsx) для бухгалтерии
-│   ├── AttachmentsStore.swift  # хранение файлов (чеки, документы) в Documents/Attachments
-│   └── AppSettings.swift       # настройки (UserDefaults): валюта, напоминание о таймере
-├── Shared/Formatting.swift     # форматирование времени/денег, палитра проектов, Color(hex:)
-└── Features/                   # экраны по модулям: Projects, Tasks, Timer, ManualTime, Settings,
-                                # Reports (отчёты по времени), Payments, Documents, Statistics
+│   ├── TimerService.swift      # Start/pause/resume/stop и восстановление таймера
+│   ├── TimeReportService.swift # Агрегация времени и обрезка по границам периода
+│   ├── BackupService.swift     # Импорт/экспорт метаданных в JSON
+│   ├── ExcelExportService.swift# Экспорт задач и времени проекта в .xlsx
+│   ├── AttachmentsStore.swift  # Локальные файлы в Documents/Attachments
+│   └── AppSettings.swift       # Настройки в UserDefaults
+├── Shared/Formatting.swift     # Время, деньги, цвета
+└── Features/                   # Projects, Tasks, Timer, ManualTime, Reports,
+                                # Payments, Documents, Statistics, Settings
 ```
 
-Ключевые решения:
+Ключевые правила:
 
-- Таймер привязан к конкретной задаче (`TimeEntry.task` обязателен); одновременно активен один таймер. Пауза закрывает текущую `TimeEntry`, продолжение создаёт новую — история не мутирует.
-- Активная запись (`end == nil`) восстанавливается после перезапуска приложения, время не теряется.
-- Итог за период по проекту — сумма всех `TimeEntry` по всем задачам с обрезкой по границам периода (`TimeReportService`).
-- Реализованы все разделы: отчёты по времени, оплаты и чеки, документы, статистика (вкладки без заглушек).
+- Время всегда привязано к задаче; одновременно активен один таймер.
+- Пауза закрывает текущую `TimeEntry`, продолжение создаёт новую запись.
+- Активная запись (`end == nil`) восстанавливается после перезапуска.
+- Отчёт суммирует записи всех задач проекта и обрезает их по границам выбранного периода.
 
-## Сборка
+Подробнее о решениях и их цене: [docs/architecture.md](docs/architecture.md).
 
-Открыть `FreelanceTracker/FreelanceTracker.xcodeproj` в Xcode и запустить схему `FreelanceTracker` на симуляторе iOS 17+. Сторонние зависимости не нужны.
+## Документы и безопасность
 
-## Workflow
+- Это однопользовательское приложение без аккаунтов, ролей и сетевого API. Привязка документа к проекту — фильтр данных, а не система авторизации.
+- Файлы копируются в sandbox: `Documents/Attachments/Documents/`, чеки — в `Documents/Attachments/Receipts/`. Оригиналы не изменяются.
+- Доступ к выбранному внешнему файлу действует только во время импорта через security-scoped URL. PhotosPicker предоставляет только выбранное изображение.
+- QuickLook открывает локальную копию. Передача наружу происходит только по явному «Поделиться» либо экспорту пользователя.
+- В проекте включён `UIFileSharingEnabled`, поэтому содержимое `Documents` доступно пользователю устройства через поддерживаемые системные средства обмена файлами.
+- JSON-бэкап содержит метаданные документов, но не их бинарное содержимое.
+- Камера, микрофон, геолокация, аккаунты и сетевые запросы не используются. Секреты и реальные пользовательские данные в репозитории не требуются.
 
-- Разработка ведётся в ветках, готовые изменения сливаются в `main`.
-- `.ios-build/` (артефакты сборки) и `artifacts/` (скриншоты проверки) не коммитятся.
+Полная матрица доступа и ограничения жизненного цикла файлов: [docs/architecture.md#правила-доступа-к-документам](docs/architecture.md#правила-доступа-к-документам).
+
+## Проверка и документация
+
+- [Архитектура и доступ к документам](docs/architecture.md)
+- [Ручные приёмочные сценарии](docs/acceptance.md)
+- [Использование ИИ](docs/ai-usage.md)
+- [Результаты проверки](demo/test-summary.md)
+- [Техническая спецификация](docs/technical-specification.md)
+- [Распределение задач](docs/task-distribution.md)
+
+## Известные ограничения
+
+- Нет аккаунтов, многопользовательского доступа, backend и синхронизации между устройствами.
+- JSON-бэкап не упаковывает сами вложения; для переноса документов их нужно экспортировать отдельно.
+- Удаление отдельного документа удаляет его файл. При каскадном удалении проекта и полном сбросе очищаются записи SwiftData, но отдельная очистка осиротевших бинарных вложений пока не реализована.
+- Разные валюты не конвертируются друг в друга.
+- Для выполнения тестов нужен установленный iOS SDK и доступный симулятор; команда и фактический результат последнего запуска указаны в отчёте проверки.
